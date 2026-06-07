@@ -42,7 +42,7 @@ User accounts for \\DESKTOP-FP77497
 Guest                    WDAGUtilityAccount
 The command completed successfully.
 
-PS C:\WINDOWS\system32> net user 61410 7716
+PS C:\WINDOWS\system32> net user 61410 ****
 System error 8646 has occurred.
 
 The system is not authoritative for the specified account and therefore cannot complete the operation. Please retry the operation using the provider associated with this account. If this is an online provider please use the provider's online site.
