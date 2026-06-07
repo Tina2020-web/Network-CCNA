@@ -1,0 +1,56 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+                                                                                                                        
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows                                                                                                                                                       
+PS C:\WINDOWS\system32> 
+>>Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+
+Path          :
+Online        : True
+RestartNeeded : False
+
+
+
+PS C:\WINDOWS\system32>
+>> Get-Service sshd
+>> Start-Service sshd
+>>  Set-Service -Name sshd -StartupType Automatic
+
+Status   Name               DisplayName
+------   ----               -----------
+Stopped  sshd               OpenSSH SSH Server
+
+
+PS C:\WINDOWS\system32>
+>> Get-Service sshd
+>> Start-Service sshd
+>>  Set-Service -Name sshd -StartupType Automatic
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  sshd               OpenSSH SSH Server
+
+
+PS C:\WINDOWS\system32> whoami
+desktop-fp77497\61410
+PS C:\WINDOWS\system32> net user
+
+User accounts for \\DESKTOP-FP77497
+
+-------------------------------------------------------------------------------
+61410                    Administrator            DefaultAccount
+Guest                    WDAGUtilityAccount
+The command completed successfully.
+
+PS C:\WINDOWS\system32> net user 61410 7716
+System error 8646 has occurred.
+
+The system is not authoritative for the specified account and therefore cannot complete the operation. Please retry the operation using the provider associated with this account. If this is an online provider please use the provider's online site.
+
+PS C:\WINDOWS\system32> net user puttyuser {set puttyuser password} /add
+The command completed successfully.
+
+PS C:\WINDOWS\system32> net localgroup administrators puttyuser /add
+The command completed successfully.
+
+PS C:\WINDOWS\system32>
